@@ -16,10 +16,16 @@ O monograma exibido no site é o oficial, extraído do PDF em vetor.
 | Lista oficial de 92 presentes, com fotos | pronta |
 | Banco de dados (Supabase) ligado | pronto |
 | Painel de acompanhamento do casal (`painel.html`) | pronto |
-| Chave PIX (`lucassprengel@gmail.com`) | preenchida |
-| **Nome do titular e cidade da conta** | **conferir** — `presentes.titular` e `presentes.cidade` no `config.js` |
-| **`og:image` com URL absoluta** | **depende do domínio final** — ver "Publicação" |
+| Chave PIX (`lucassprengel@gmail.com`), titular e cidade | preenchidos |
+| Prévia do link no WhatsApp (`og:image` com URL absoluta) | pronta |
+| Seção de dress code, com inspirações para elas e eles | pronta |
+| Verificação diária do banco (aba **Actions** → *Banco do site*) | ligada — mantém o banco acordado e avisa por e-mail se algo falhar |
 | Planilha do Google para o RSVP | não é necessária: as confirmações caem no painel |
+
+> **Até o casamento:** o GitHub desliga agendamentos de repositórios sem
+> nenhum commit há 60 dias. Se até lá ninguém mexer no repositório e
+> chegar o e-mail de aviso, basta qualquer alteração pequena (ou clicar em
+> **Enable workflow** na aba Actions) para a verificação continuar.
 
 Antes de mandar o link para os convidados, **façam um PIX de teste de
 R$ 1,00** pelo próprio site e confiram se o dinheiro chegou.
